@@ -1,0 +1,71 @@
+body {
+  background-color: #f4f6f8;
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #222;
+}
+
+.header {
+  text-align: center;
+  background: #ffffff;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  border-radius: 12px;
+  margin-bottom: 20px;
+}
+
+.kpi-container {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.kpi {
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  border-radius: 10px;
+  padding: 15px 25px;
+  text-align: center;
+  margin: 10px;
+}
+
+.section-title {
+  color: #1976d2;
+  font-weight: 600;
+}
+
+.graph {
+  border-radius: 10px;
+  background-color: #fff;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.logo {
+  height: 60px;
+  width: auto;
+  margin-bottom: 10px;
+}
+
+.title {
+  color: #1976d2;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 16px;
+}
